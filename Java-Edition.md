@@ -33,3 +33,11 @@ public void processDatapack(@NonNull JSONObject datapack){
 }
 ```
 
+## Send Datapackets
+Simply in the org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostServer class Execute the sendDataPacket function
+
+Something like that:
+```java
+ServerWebGamePostServer server;
+server.sendDataPacket(identifier, json); //identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) Json Is com.alibaba.fastjson2.JSONObject
+```
