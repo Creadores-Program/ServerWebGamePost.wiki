@@ -38,6 +38,36 @@ Simply in the org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostSer
 
 Something like that:
 ```java
-ServerWebGamePostServer server;
+//ServerWebGamePostServer = server
 server.sendDataPacket(identifier, json); //identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) Json Is com.alibaba.fastjson2.JSONObject
+```
+## Create instance
+You must create a new org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostServer instance
+```java
+ServerWebGamePostServer server = new ServerWebGamePostServer(port, imgSrc, procecerDatapacks);
+// port = int(Here you must specify the port where the server opens), imgSrc = String (Directory in string of the server icon type image can be null), procecerDatapacks = ProcessDatapackServer (Datapacket handling instance class)
+```
+## Implement HTTPS encryption
+If you want to implement HTTPS just use the Spark java API
+
+Get the spark service:
+```java
+//ServerWebGamePostServer = server
+server.getSparkServer();
+```
+
+# Create Client
+## Processing Datapackets
+First you need to extend the org.CreadoresProgram.ServerWebGamePost.client.ProcessDatapackClient class
+
+And to process the datapackets that the server sends you must implement Override to the processDatapack function
+
+Something like that:
+```java
+@Override
+public void processDatapack(@NonNull JSONObject datapack){
+      //code...
+      //JSONObject= com.alibaba.fastjson2.JSONObject
+      //NonNull = lombok.NonNull
+}
 ```
