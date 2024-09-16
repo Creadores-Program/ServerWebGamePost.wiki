@@ -17,7 +17,8 @@ I in dependencies:
 </dependency>
 ```
 
-# Use in Server
+# Create Server
+## Processing Datapackets
 First you need to extend the org.CreadoresProgram.ServerWebGamePost.server.ProcessDatapackServer class
 
 And to process the datapackets that the client sends you must implement Override to the processDatapack function
@@ -31,3 +32,4 @@ public void processDatapack(@NonNull JSONObject datapack){
       //NonNull = lombok.NonNull
 }
 ```
+
