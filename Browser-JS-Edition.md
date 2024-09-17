@@ -1,7 +1,7 @@
 # Installation
 In your Html add this:
 ```html
-<script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.0/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.0.0/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
 ```
 If the server you want to query does not support HTTPS, you probably need to add the following tag to the header of your Html:
 ```html
