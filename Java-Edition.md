@@ -2,16 +2,15 @@
 In maven you must add the following repository:
 ```xml
 <repository>
-  <id>github</id>
-  <name>GitHub Packages</name> 
-  <url>https://maven.pkg.github.com/Creadores-Program/ServerWebGamePost</url>
+  <id>jitpack.io</id>
+  <url>https://jitpack.io</url>
 </repository>
 ```
 
 I in dependencies:
 ```xml
 <dependency>
- <groupId>org.creadoresprogram</groupId>
+ <groupId>com.github.Creadores-Program</groupId>
  <artifactId>ServerWebGamePost</artifactId>
  <version>1.0.0</version>
 </dependency>
