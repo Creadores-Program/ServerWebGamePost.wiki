@@ -15,7 +15,14 @@ I in dependencies:
  <version>1.0.0</version>
 </dependency>
 ```
-
+## Or by the releases jar file
+```xml
+<dependency>
+ <groupId>org.creadoresprogram</groupId>
+ <artifactId>ServerWebGamePost</artifactId>
+ <version>1.0.0</version>
+</dependency>
+```
 # Create Server
 ## Processing Datapackets
 First you need to extend the org.CreadoresProgram.ServerWebGamePost.server.ProcessDatapackServer class
