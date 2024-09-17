@@ -4,7 +4,7 @@ In your script add this with NPM installed
 package.json:
 ```json
 "dependencies":{
-  "ServerWebGamePost": "1.0"
+  "ServerWebGamePost": "1.0.0"
 }
 ```
 
