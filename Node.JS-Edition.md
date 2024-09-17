@@ -1,6 +1,11 @@
 # NPM
 In your script add this with NPM installed
 
+npm Command:
+```shell
+npm install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.0.0/ServerWebGamePost-1.0.0.Nodejs.Edition.tgz
+```
+
 package.json:
 ```json
 "dependencies":{
