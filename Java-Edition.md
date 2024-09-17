@@ -30,6 +30,7 @@ public void processDatapack(@NonNull JSONObject datapack){
       //code...
       //JSONObject= com.alibaba.fastjson2.JSONObject
       //NonNull = lombok.NonNull
+      //this.server = org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostServer instance
 }
 ```
 
@@ -39,7 +40,7 @@ Simply in the org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostSer
 Something like that:
 ```java
 //ServerWebGamePostServer = server
-server.sendDataPacket(identifier, json); //identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) Json Is com.alibaba.fastjson2.JSONObject
+server.sendDataPacket(identifier, json); //identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) json Is com.alibaba.fastjson2.JSONObject
 ```
 ## Create instance
 You must create a new org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostServer instance
@@ -56,6 +57,9 @@ Get the spark service:
 server.getSparkServer();
 ```
 
+## Stop server
+just run the stop function in the Server class
+
 # Create Client
 ## Processing Datapackets
 First you need to extend the org.CreadoresProgram.ServerWebGamePost.client.ProcessDatapackClient class
@@ -69,5 +73,25 @@ public void processDatapack(@NonNull JSONObject datapack){
       //code...
       //JSONObject= com.alibaba.fastjson2.JSONObject
       //NonNull = lombok.NonNull
+      //this.server = org.CreadoresProgram.ServerWebGamePost.client.ServerWebGamePostClient instance
 }
+```
+
+## Send Datapackets
+Simply in the org.CreadoresProgram.ServerWebGamePost.client.ServerWebGamePostClient class Execute the sendDataPacket function
+
+Something like that:
+```java
+//ServerWebGamePostClient = client
+client.sendDataPacket(json); //Remember to add the identifier key to the json (it is a String) json Is com.alibaba.fastjson2.JSONObject
+```
+
+## Create Instance
+You must create a new org.CreadoresProgram.ServerWebGamePost.client.ServerWebGamePostClient instance
+```java
+ServerWebGamePostClient client = new ServerWebGamePostClient(domain, port, isHttps);
+// domain = String(server domain or ip), port = int(Here you must specify the port where the server), isHttps = boolean(Find out if the server has HTTPS encryption or not)
+ProcessDatapackClient procecerDatapacks = new ProcessDatapackClient(client);//your class extends
+client.setProcessDatapacks(procecerDatapacks);
+//procecerDatapacks = ProcessDatapackClient (Datapacket handling instance class)
 ```
