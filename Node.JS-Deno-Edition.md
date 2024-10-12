@@ -13,16 +13,17 @@ package.json:
   "ServerWebGamePost": "1.0.0"
 }
 ```
+
+Script:
+```js
+const ServerWebGamePost = requiere("ServerWebGamePost");
+```
+
 ## Deno:
 
 Your module or project:
 ```js
 //Soon...
-```
-
-Script:
-```js
-const ServerWebGamePost = requiere("ServerWebGamePost");
 ```
 
 # Create Server
