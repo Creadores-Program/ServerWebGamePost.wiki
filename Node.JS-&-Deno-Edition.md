@@ -1,12 +1,12 @@
 # NPM
 In your script add this with NPM installed
-## Node.js
 
 npm Command:
 ```shell
 npm install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.0.0/ServerWebGamePost-1.0.0.Nodejs.Edition.tgz
 ```
 
+## Node.js
 package.json:
 ```json
 "dependencies":{
@@ -20,8 +20,17 @@ const ServerWebGamePost = requiere("ServerWebGamePost");
 ```
 
 ## Deno:
+deno.json:
+```json
+{
+  "nodeModulesDir": "auto"
+}
+```
 
-Same as above but following the instructions for using Deno nodejs npm modules
+Script:
+```js
+import * as ServerWebGamePost from "npm:ServerWebGamePost";
+```
 
 # Create Server
 
