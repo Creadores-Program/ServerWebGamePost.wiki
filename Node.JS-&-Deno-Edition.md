@@ -23,7 +23,7 @@ const ServerWebGamePost = requiere("ServerWebGamePost");
 deno.json:
 ```json
 {
-  "nodeModulesDir": "auto"
+  "nodeModulesDir": true
 }
 ```
 
