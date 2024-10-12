@@ -29,7 +29,9 @@ deno.json:
 
 Script:
 ```js
-import * as ServerWebGamePost from "npm:ServerWebGamePost";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
+const ServerWebGamePost = require("ServerWebGamePost");
 ```
 
 # Create Server
