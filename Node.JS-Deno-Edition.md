@@ -1,5 +1,6 @@
 # NPM
 In your script add this with NPM installed
+## Node.js
 
 npm Command:
 ```shell
@@ -11,6 +12,12 @@ package.json:
 "dependencies":{
   "ServerWebGamePost": "1.0.0"
 }
+```
+## Deno:
+
+Your module or project:
+```js
+//Soon...
 ```
 
 Script:
