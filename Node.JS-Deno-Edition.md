@@ -21,10 +21,7 @@ const ServerWebGamePost = requiere("ServerWebGamePost");
 
 ## Deno:
 
-Your module or project:
-```js
-//Soon...
-```
+Same as above but following the instructions for using Deno nodejs npm modules
 
 # Create Server
 
