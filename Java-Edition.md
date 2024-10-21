@@ -12,7 +12,7 @@ I in dependencies:
 <dependency>
  <groupId>com.github.Creadores-Program</groupId>
  <artifactId>ServerWebGamePost</artifactId>
- <version>1.0.0</version>
+ <version>1.0.1</version>
 </dependency>
 ```
 ## Or by the releases jar file
