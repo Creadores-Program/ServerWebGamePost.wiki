@@ -16,6 +16,9 @@ in your File.py:
 import ServerWebGamePost
 ```
 # Create Server
+
+THE SERVER MUST BE OPENED IN A THREAD SEPARATE FROM THE MAIN ONE SINCE THE MODULE USED ENTERS AN INFINITE LOOP TO RECEIVE REQUESTS
+
 ## Processing Datapackets
 First you need to extend the ServerWebGamePost.Server.ProcessDatapackServer class
 
