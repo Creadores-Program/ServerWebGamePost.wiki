@@ -75,7 +75,7 @@ You must create a new ServerWebGamePost.Client instance
 ```py
 client = ServerWebGamePost.Client(domain, port, isHttps)
 # domain = String (server domain or IP)
-# port = Int (Server port)
+# port = String (Server port)
 # isHttps= boolean (whether the server has HTTPS encryption or not)
 client.setProcessDatapacks(callback)
 # callback = function(Callback in charge of handling data packets )
