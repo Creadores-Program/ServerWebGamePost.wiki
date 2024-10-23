@@ -3,16 +3,13 @@ In your Html add this:
 ```html
 <script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.0.1/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
 ```
-If the server you want to query does not support HTTPS, you probably need to add the following tag to the header of your Html:
-```html
-<meta
-  http-equiv="Content-Security-Policy"
-  content="upgrade-insecure-requests" />
-<!-- If it doesn't work you can also try: -->
-<meta
-  http-equiv="Content-Security-Policy"
-  content="default-src https: http:; script-src https: http:;" />
-```
+> [!WARNING]
+> If the server you want to query does not support HTTPS, you probably need to add the following tag to the header of your Html:
+> ```html
+> <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+> <!-- If it doesn't work you can also try: -->
+> <meta http-equiv="Content-Security-Policy" content="default-src https: http:; script-src https: http:;" />
+> ```
 
 # Create Server
 Not supported!
