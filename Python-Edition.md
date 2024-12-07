@@ -3,7 +3,7 @@ PIP must be installed in your project
 
 pip Command:
 ```shell
-pip install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.0.1/ServerWebGamePost-1.0.0.Python.Edition.tar.gz
+pip install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.1.0/ServerWebGamePost-1.1.0.Python.Edition.tar.gz
 ```
 And:
 ```shell
