@@ -32,10 +32,9 @@ And to process the datapackets that the client sends you must implement Override
 Something like that:
 ```java
 @Override
-public void processDatapack(@NonNull JSONObject datapack){
+public void processDatapack(JSONObject datapack){
       //code...
       //JSONObject= com.alibaba.fastjson2.JSONObject
-      //NonNull = lombok.NonNull
       //this.server = org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostServer instance
 }
 ```
@@ -75,10 +74,9 @@ And to process the datapackets that the server sends you must implement Override
 Something like that:
 ```java
 @Override
-public void processDatapack(@NonNull JSONObject datapack){
+public void processDatapack(JSONObject datapack){
       //code...
       //JSONObject= com.alibaba.fastjson2.JSONObject
-      //NonNull = lombok.NonNull
       //this.server = org.CreadoresProgram.ServerWebGamePost.client.ServerWebGamePostClient instance
 }
 ```
