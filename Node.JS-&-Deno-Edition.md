@@ -3,14 +3,14 @@ In your script add this with NPM installed
 
 npm Command:
 ```shell
-npm install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.1.0/ServerWebGamePost-1.1.0.Nodejs.Edition.tgz
+npm install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.1.1/ServerWebGamePost-1.1.1.Nodejs.Edition.tgz
 ```
 
 ## Node.js
 package.json:
 ```json
 "dependencies":{
-  "ServerWebGamePost": "1.1.0"
+  "ServerWebGamePost": "1.1.1"
 }
 ```
 
