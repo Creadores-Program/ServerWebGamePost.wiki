@@ -6,9 +6,8 @@ In your Html add this:
 > [!NOTE]
 > If the server you want to query does not support HTTPS, you probably need to add the following tag to the header of your Html:
 > ```html
-> <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
-> <!-- If it doesn't work you can also try: -->
-> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' http: https:; connect-src 'self' http: https:;"/>
+> <!--Add more pages that you fetch separated by a space and replace example.com with the domain or ip where your ServerWebGamePost server is located-->
+> <meta http-equiv="Content-Security-Policy" content="connect-src 'self' http://example.com">
 > ```
 
 # Create Server
