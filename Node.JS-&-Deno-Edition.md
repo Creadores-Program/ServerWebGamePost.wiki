@@ -46,7 +46,7 @@ function processDatapacks(datapack){
 ```
 
 ## Send Datapackets
-You can use the sendDataPacket function of the Server class:
+You can use the sendDatapacket function of the Server class:
 ```js
 //server = ServerWebGamePost.Server Instance
 server.sendDataPacket(datapack.identifier, {
