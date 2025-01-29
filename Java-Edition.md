@@ -12,7 +12,7 @@ I in dependencies:
 <dependency>
  <groupId>com.github.Creadores-Program</groupId>
  <artifactId>ServerWebGamePost</artifactId>
- <version>1.1.1</version>
+ <version>1.2.0</version>
 </dependency>
 ```
 ## Or by the releases jar file
@@ -20,7 +20,7 @@ I in dependencies:
 <dependency>
  <groupId>org.creadoresprogram</groupId>
  <artifactId>ServerWebGamePost</artifactId>
- <version>1.1.1</version>
+ <version>1.2.0</version>
 </dependency>
 ```
 # Create Server
@@ -47,6 +47,13 @@ Something like that:
 //ServerWebGamePostServer = server
 server.sendDataPacket(identifier, json); //identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) json Is com.alibaba.fastjson2.JSONObject
 ```
+
+## Ban IP
+You can ban IPs with the banIp and unbanIp functions in ServerWebGamePostServer class (The IP is String and is only that argument)
+
+## Filter Origins
+If you never run filter origins the origin header will be "*" if you run it it will only accept the given origins (Origin Header) The functions addFilterOrigin and removeFilterOrigin in ServerWebGamePostServer class only accept one string argument.
+
 ## Create instance
 You must create a new org.CreadoresProgram.ServerWebGamePost.server.ServerWebGamePostServer instance
 ```java
