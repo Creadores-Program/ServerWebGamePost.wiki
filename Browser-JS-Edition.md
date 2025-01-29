@@ -4,11 +4,7 @@ In your Html add this:
 <script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.2.0/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
 ```
 > [!NOTE]
-> If the server you want to query does not support HTTPS, you probably need to add the following tag to the header of your Html:
-> ```html
-> <!--Add more pages that you fetch separated by a space and replace example.com with the domain or ip where your ServerWebGamePost server is located-->
-> <meta http-equiv="Content-Security-Policy" content="connect-src 'self' http://example.com">
-> ```
+> If your server does not support HTTPS I recommend using an HTTPS proxy there are some free options like Vercel to host your proxy
 
 # Create Server
 Not supported!
