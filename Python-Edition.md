@@ -38,6 +38,7 @@ Something like that:
 server.sendDataPacket(identifier, json) #identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) json is datapacket in json object
 # in ServerWebGamePost.Server.ProcessDatapackServer = self.server.serverFat
 ```
+
 ## Ban IP
 You can ban IPs with the banIp and unbanIp functions in ServerWebGamePost.Server class (The IP is String and is only that argument)
 
