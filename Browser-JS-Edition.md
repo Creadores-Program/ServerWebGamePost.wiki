@@ -4,7 +4,7 @@ In your Html add this:
 <script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.2.0/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
 ```
 > [!NOTE]
-> If your server does not support HTTPS I recommend using an HTTPS proxy there are some free options like Vercel to host your proxy
+> If your server does not support HTTPS, I recommend using an HTTPS proxy. [SecureProxyLink](https://github.com/Creadores-Program/SecureProxyLink) is a great option that you can host for free on platforms like Vercel
 
 # Create Server
 Not supported!
