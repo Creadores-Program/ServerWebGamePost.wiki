@@ -3,7 +3,7 @@ PIP must be installed in your project
 
 pip Command:
 ```shell
-pip install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.1.1/ServerWebGamePost-1.1.1.Python.Edition.tar.gz
+pip install https://github.com/Creadores-Program/ServerWebGamePost/releases/download/1.2.0/ServerWebGamePost-1.2.0.Python.Edition.tar.gz
 ```
 And:
 ```shell
@@ -38,6 +38,12 @@ Something like that:
 server.sendDataPacket(identifier, json) #identifier you must obtain from the datapacket that the client gives in its datapacket (it is a String) json is datapacket in json object
 # in ServerWebGamePost.Server.ProcessDatapackServer = self.server.serverFat
 ```
+## Ban IP
+You can ban IPs with the banIp and unbanIp functions in ServerWebGamePost.Server class (The IP is String and is only that argument)
+
+## Filter Origins
+If you never run filter origins the origin header will be "*" if you run it it will only accept the given origins (Origin Header) The functions addFilterOrigin and removeFilterOrigin in ServerWebGamePost.Server class only accept one string argument.
+
 ## Create Instance
 You must create a new ServerWebGamePost.Server instance
 ```py
