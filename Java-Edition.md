@@ -12,7 +12,7 @@ I in dependencies:
 <dependency>
  <groupId>com.github.Creadores-Program</groupId>
  <artifactId>ServerWebGamePost</artifactId>
- <version>1.2.0</version>
+ <version>1.2.1</version>
 </dependency>
 ```
 ## Or by the releases jar file
@@ -20,7 +20,7 @@ I in dependencies:
 <dependency>
  <groupId>org.creadoresprogram</groupId>
  <artifactId>ServerWebGamePost</artifactId>
- <version>1.2.0</version>
+ <version>1.2.1</version>
 </dependency>
 ```
 # Create Server
