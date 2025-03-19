@@ -106,3 +106,9 @@ $client->sendDatapacket($datapacket);
 PHP itself does not include an HTTP server with built-in HTTPS support like Node.js does, so you must configure HTTPS using Apache, Nginx, or a similar server.
 If you configure your server to use HTTPS, be sure to set the $isHttps parameter to true when creating the Client instance.
 ## Summary
+- **Server:** Set up a Server instance with a port, an optional image path, and a callback for processing datapackets.
+- **Client:** Set up a Client instance with the domain, port, and HTTPS flag; assign the processing callback and send datapackets using sendDatapacket.
+- **Security and Filtering:** Use functions to ban IPs or filter origins as required.
+
+> [!NOTE]
+> Make sure your PHP environment is at least version 5.4 so that the features used in the code are supported.
