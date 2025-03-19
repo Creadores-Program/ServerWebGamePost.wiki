@@ -15,7 +15,7 @@ Before using this module, you need to enable HttpService in your game:
 
 ## 2. Installation
 
-Place the file `ServerWebGamePost.lua` in a module within your game (for example, in `ReplicatedStorage` or `ServerScriptService`).
+Place the file `ServerWebGamePostClient.lua` in a module within your game (for example, in `ReplicatedStorage` or `ServerScriptService`).
 
 ---
 
@@ -41,7 +41,7 @@ Require the module and create a new instance of the client by specifying the dom
 ```lua
 -- Assuming the module is stored in ReplicatedStorage
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local ServerWebGamePostClient = require(ReplicatedStorage:WaitForChild("ServerWebGamePost"))
+local ServerWebGamePostClient = require(ReplicatedStorage:WaitForChild("ServerWebGamePostClient"))
 
 -- Create a client instance
 local domain = "example.com"  -- Server domain or IP
