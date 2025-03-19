@@ -1,7 +1,7 @@
 # Installation
 In your Html add this:
 ```html
-<script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.2.0/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/Creadores-Program/ServerWebGamePost@1.2.1/browser/org/CreadoresProgram/ServerWebGamePost/client/ServerWebGamePostClient.js"></script>
 ```
 > [!NOTE]
 > If your server does not support HTTPS, I recommend using an HTTPS proxy. [SecureProxyLink](https://github.com/Creadores-Program/SecureProxyLink) is a great option that you can host for free on platforms like Vercel
